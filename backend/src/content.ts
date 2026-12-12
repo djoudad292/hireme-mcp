@@ -17,10 +17,8 @@ export const PROFILE = {
   contact: {
     email: "contact@djaouad.is-a.dev",
     whatsapp: "+213780688125",
-    // VERIFIED 2026-10-04: cal.com/djaouad/30min returns HTTP 404 — the handle
-    // was never created. Calendly handle below is live. This must stay
-    // identical to portfolio-website/lib/positioning.ts BOOKING_URL.
-    booking: "https://calendly.com/oufr29/30min",
+    // Owner rule: no external booking links — portfolio contact page only.
+    booking: "https://djaouad.is-a.dev/#contact",
     portfolio: "https://djaouad.is-a.dev",
     github: "https://github.com/djoudad292",
     linkedin: "https://linkedin.com/in/djaouad-frih",

@@ -12,7 +12,7 @@ import { notifyBrief } from "./notify.js";
  * link so an agent can act, not just inform.
  */
 
-const BOOKING_LINE = `Book a free call: ${AVAILABILITY.bookingUrl}`;
+const BOOKING_LINE = `Book via portfolio: ${AVAILABILITY.bookingUrl}`;
 
 function text(payload: string) {
   return { content: [{ type: "text" as const, text: payload }] };
@@ -121,7 +121,7 @@ export async function handleGetNextSlot() {
       AVAILABILITY.note,
       `Timezone: ${AVAILABILITY.timezone}`,
       "",
-      `Pick any open slot directly: ${AVAILABILITY.bookingUrl}`,
+      `Book via portfolio: ${AVAILABILITY.bookingUrl}`,
     ].join("\n"),
   );
 }
