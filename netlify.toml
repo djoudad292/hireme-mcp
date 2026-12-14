@@ -4,7 +4,7 @@
   publish = "out"
 
 [build.environment]
-  NEXT_PUBLIC_API_URL = "https://mcp.djaouad.tech"
+  NEXT_PUBLIC_API_URL = "https://mcp.djaouad.is-a.dev"
 
 # ---- Bridge: one domain for everything -------------------------------
 # Console runs here; MCP/REST/widget are transparently proxied to Render.
