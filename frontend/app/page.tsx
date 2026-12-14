@@ -55,12 +55,12 @@ function McpPanel() {
           </p>
           <div className="rounded-md bg-secondary px-3 py-2.5 text-muted-foreground">
             <p className="mb-1 text-[9px] uppercase tracking-wider">user</p>
-            Find me a freelance AI engineer under $2k for a support chatbot.
+            Find me a freelance AI engineer for a support chatbot. Find someone good and send them my requirements.
           </div>
           <div className="rounded-md border border-border bg-background px-3 py-2.5">
             <p className="mb-1 text-[9px] uppercase tracking-wider text-foreground">agent · tool call</p>
             <p className="text-muted-foreground">get_pricing() →</p>
-            <p className="mt-1 text-foreground">Reliability audit — $900 · 5 days. Builds from $3,500.</p>
+            <p className="mt-1 text-foreground">Free reliability audit · 5 days. Builds from $3,500.</p>
           </div>
           <div className="rounded-md border border-border bg-background px-3 py-2.5">
             <p className="mb-1 text-[9px] uppercase tracking-wider text-foreground">agent · tool call</p>
@@ -176,7 +176,11 @@ export default function Home() {
         <div className="mt-8 grid gap-3.5 md:grid-cols-3">
           {[
             {
-              prompt: '"Claude — I need a freelance AI engineer to build a support chatbot under $2,000. Find someone good and send them my requirements."',
+              prompt: '"Claude — I need a freelance AI engineer to build a support chatbot. Find someone good and send them my requirements."',
+              tools: ["get_pricing", "search_projects", "submit_project_brief"],
+            },
+            {
+              prompt: '"Find me a freelance AI engineer to build my client a production retrieval system, quoted fixed-price as my delivery layer."',
               tools: ["get_pricing", "search_projects", "submit_project_brief"],
             },
             {
