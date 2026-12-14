@@ -5,4 +5,4 @@ startCommand:
   configSchema:
     type: object
     properties: {}
-  url: https://mcp.djaouad.tech/mcp
+  url: https://mcp.djaouad.is-a.dev/mcp

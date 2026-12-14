@@ -3,7 +3,7 @@
   "name": "io.github.djoudad292/hireme-mcp",
   "title": "HireMe MCP",
   "description": "The first portfolio AI agents can hire. Profile, products, pricing and briefs over MCP.",
-  "websiteUrl": "https://mcp.djaouad.tech",
+  "websiteUrl": "https://mcp.djaouad.is-a.dev",
   "repository": {
     "url": "https://github.com/djoudad292/hireme-mcp",
     "source": "github"
@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.djaouad.tech/mcp"
+      "url": "https://mcp.djaouad.is-a.dev/mcp"
     }
   ]
 }
