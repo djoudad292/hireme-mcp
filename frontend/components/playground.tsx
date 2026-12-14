@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Play, Loader2 } from "lucide-react";
+import { Play, Loader2, X } from "lucide-react";
 
 const API = process.env.NEXT_PUBLIC_API_URL ?? "https://mcp.djaouad.is-a.dev";
 const WAKING_UP = "The demo API is waking up — try again in a few seconds.";
@@ -106,7 +106,12 @@ export function Playground() {
           <p className="px-4 pt-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
             response
           </p>
-          {error && <p className="px-4 py-3 font-mono text-xs text-muted-foreground">✗ {error}</p>}
+          {error && (
+            <p className="px-4 py-3 font-mono text-xs text-muted-foreground">
+              <X className="mr-1.5 inline-block h-3.5 w-3.5 align-[-2px]" aria-hidden="true" />
+              {error}
+            </p>
+          )}
           <pre className="max-h-[320px] overflow-auto whitespace-pre-wrap px-4 py-3 font-mono text-xs leading-relaxed text-muted-foreground">
             {result || "// pick a tool and hit run — this calls the live API the MCP tools use"}
           </pre>

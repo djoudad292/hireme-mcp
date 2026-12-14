@@ -1,4 +1,4 @@
-import { ArrowUpRight, Download, Plug } from "lucide-react";
+import { ArrowUpRight, Check, Download, Plug } from "lucide-react";
 import { Playground } from "@/components/playground";
 import { ConnectConfigs } from "@/components/connect-configs";
 import { WakeSplash } from "@/components/wake-splash";
@@ -65,11 +65,11 @@ function McpPanel() {
           <div className="rounded-md border border-border bg-background px-3 py-2.5">
             <p className="mb-1 text-[9px] uppercase tracking-wider text-foreground">agent · tool call</p>
             <p className="text-muted-foreground">search_projects("RAG") →</p>
-            <p className="mt-1 text-foreground">Smart PDF Workspace — docs.djaouad.is-a.dev ✓</p>
+            <p className="mt-1 text-foreground">Smart PDF Workspace — docs.djaouad.is-a.dev <Check className="inline-block h-3.5 w-3.5 align-[-2px]" aria-hidden="true" /></p>
           </div>
           <div className="rounded-md bg-foreground px-3 py-2.5 font-medium text-background">
             <p className="mb-1 text-[9px] uppercase opacity-70">submit_project_brief()</p>
-            Brief filed ✓ Fixed quote within 24h.
+            Brief filed <Check className="inline-block h-3.5 w-3.5 align-[-2px]" aria-hidden="true" /> Fixed quote within 24h.
           </div>
         </div>
       </div>
