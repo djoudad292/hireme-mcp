@@ -12,7 +12,7 @@ function Navbar() {
   return (
     <nav className="sticky top-0 z-50 border-b border-border bg-background">
       <div className="mx-auto flex h-14 items-center justify-between max-w-6xl px-5">
-        <a href="#" className="text-lg font-bold tracking-tight">HireMe MCP</a>
+        <a href="#" className="inline-flex items-center gap-2 text-lg font-bold tracking-tight"><img src="/logo.png" alt="" className="h-8 w-8 rounded-lg" />HireMe MCP</a>
         <div className="flex items-center gap-3">
           <a
             href={APK_URL}
