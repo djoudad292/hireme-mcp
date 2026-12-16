@@ -50,8 +50,12 @@ function McpPanel() {
           <span className="ml-auto font-mono text-[10px] text-muted-foreground">claude — mcp</span>
         </div>
         <div className="space-y-3.5 p-5 font-mono text-[11px] leading-relaxed sm:p-6">
+          {/* The version is split across text nodes on purpose: as a single
+              text node, "hireme-mcp@1.0.0" looks like an email address, so
+              Cloudflare Email Obfuscation rewrites it to [email protected]
+              in the delivered HTML and React hydration fails (#418). */}
           <p className="flex items-center gap-2 text-foreground">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" /> connected · hireme-mcp@1.0.0
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" /> connected · hireme-mcp@{"1.0.0"}
           </p>
           <div className="rounded-md bg-secondary px-3 py-2.5 text-muted-foreground">
             <p className="mb-1 text-[9px] uppercase tracking-wider">user</p>
@@ -60,7 +64,7 @@ function McpPanel() {
           <div className="rounded-md border border-border bg-background px-3 py-2.5">
             <p className="mb-1 text-[9px] uppercase tracking-wider text-foreground">agent · tool call</p>
             <p className="text-muted-foreground">get_pricing() →</p>
-            <p className="mt-1 text-foreground">Free reliability audit · 5 days. Builds from $3,500.</p>
+            <p className="mt-1 text-foreground">Free reliability audit · one week. Builds from $3,500.</p>
           </div>
           <div className="rounded-md border border-border bg-background px-3 py-2.5">
             <p className="mb-1 text-[9px] uppercase tracking-wider text-foreground">agent · tool call</p>
