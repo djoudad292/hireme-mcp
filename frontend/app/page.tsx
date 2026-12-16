@@ -195,9 +195,9 @@ export default function Home() {
               prompt: '"Compare Djaouad\'s pricing vs an agency for a document-Q&A product, and check his next opening."',
               tools: ["get_pricing", "search_projects", "get_next_slot"],
             },
-          ].map((s) => (
+          ].map((s, i) => (
             <figure
-              key={s.tools[0]}
+              key={`${s.tools[0]}-${i}`}
               className="flex flex-col rounded-md border-l-2 border-l-foreground border-border bg-card px-5 py-4"
             >
               <blockquote className="text-sm leading-relaxed">{s.prompt}</blockquote>
